@@ -216,6 +216,7 @@ Those interested in Uniswap v3 are invited to explore AUS's collection of resour
 <a name="liquidity-provider-tools--portfolio-management" />
 
 ### Liquidity provider tools
+- [Bitpont Earn](https://www.bitpont.com/earn/base/liquidity/?protocol=uniswap-v3) - Compare Uniswap v3 pools on Base and review price ranges and fee tiers
 - [Sommelier Finance](https://app.sommelier.finance/) - Add liquidity to Uniswap v3
 
 <a name="simulators" />
